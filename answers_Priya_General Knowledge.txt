@@ -1,0 +1,8 @@
+Student: Priya
+Quiz: General Knowledge
+Score: 1/1
+
+Q: Which planet is known as "Red Planet"?
+Your Answer: C
+Correct Answer: C
+

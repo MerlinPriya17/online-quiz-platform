@@ -1,0 +1,7 @@
+Q: Which planet is known as "Red Planet"?
+A: Venus
+B: Earth
+C: Mars
+D: Jupiter
+Correct: C
+
